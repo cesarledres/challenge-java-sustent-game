@@ -12,7 +12,7 @@ public class CorsConfig {
     public CorsFilter corsFilter() {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowedOrigins(List.of(
-                "https://challenge2semestre.vercel.app/"
+                "https://challenge-soul-up-2-semestre.vercel.app"
         ));
 
         config.setAllowedMethods(List.of(
@@ -25,7 +25,7 @@ public class CorsConfig {
 
         config.setAllowedHeaders(List.of(
                 "Content-Type",
-                "Autorization"
+                "Authorization"
         ));
 
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
