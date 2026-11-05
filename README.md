@@ -118,6 +118,23 @@ Exemplo ilustrativo de resposta JSON:
 
 > Os campos e caminhos apresentados são exemplos e devem ser ajustados conforme os DTOs e endpoints implementados.
 
+## 🖥️ Interface Web
+
+O SustentGame também conta com uma interface web desenvolvida para consumir a API RESTful, permitindo que os usuários interajam com as funcionalidades da plataforma de forma visual e intuitiva.
+
+Por meio do site, é possível visualizar e gerenciar informações de usuários, consultar vídeos cadastrados e acompanhar o ranking de pontuação.
+
+A interface realiza requisições HTTP à API desenvolvida com Java e Spring Boot, utilizando os endpoints disponibilizados pelo backend para obter e manipular os dados.
+
+### Funcionalidades da Interface
+
+- Visualização e gerenciamento de usuários.
+- Cadastro e consulta de vídeos.
+- Acompanhamento do ranking de usuários.
+- Integração com a API RESTful por meio de requisições HTTP.
+
+Acesse o site: https://challenge-soul-up-2-semestre.vercel.app
+
 ---
 
 ## ⚠️ Tratamento de Exceções
