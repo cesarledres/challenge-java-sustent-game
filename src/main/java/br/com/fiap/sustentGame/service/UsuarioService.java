@@ -23,8 +23,6 @@ public class UsuarioService {
 
         usuario.setNome(dados.nome());
         usuario.setEmail(dados.email());
-        usuario.setPontos(dados.pontos());
-
 
         Usuario salvo = usuarioRepository.save(usuario);
 
@@ -51,7 +49,6 @@ public class UsuarioService {
 
         usuario.setNome(dados.nome());
         usuario.setEmail(dados.email());
-        usuario.setPontos(dados.pontos());
 
         return paraResponseDTO(usuarioRepository.save(usuario));
     }
