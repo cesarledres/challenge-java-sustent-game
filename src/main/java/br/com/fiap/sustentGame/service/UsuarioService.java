@@ -1,7 +1,7 @@
 package br.com.fiap.sustentGame.service;
 
-import br.com.fiap.sustentGame.dto.UsuarioRequestDTO;
-import br.com.fiap.sustentGame.dto.UsuarioResponseDTO;
+import br.com.fiap.sustentGame.dto.request.UsuarioRequestDTO;
+import br.com.fiap.sustentGame.dto.response.UsuarioResponseDTO;
 import br.com.fiap.sustentGame.model.Usuario;
 import br.com.fiap.sustentGame.repository.UsuarioRepository;
 import org.springframework.http.HttpStatus;

@@ -1,7 +1,7 @@
 package br.com.fiap.sustentGame.service;
 
-import br.com.fiap.sustentGame.dto.VideoRequestDTO;
-import br.com.fiap.sustentGame.dto.VideoResponseDTO;
+import br.com.fiap.sustentGame.dto.request.VideoRequestDTO;
+import br.com.fiap.sustentGame.dto.response.VideoResponseDTO;
 import br.com.fiap.sustentGame.model.Usuario;
 import br.com.fiap.sustentGame.model.Video;
 import br.com.fiap.sustentGame.repository.UsuarioRepository;

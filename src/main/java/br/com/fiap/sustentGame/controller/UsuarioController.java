@@ -1,7 +1,7 @@
 package br.com.fiap.sustentGame.controller;
 
-import br.com.fiap.sustentGame.dto.UsuarioRequestDTO;
-import br.com.fiap.sustentGame.dto.UsuarioResponseDTO;
+import br.com.fiap.sustentGame.dto.request.UsuarioRequestDTO;
+import br.com.fiap.sustentGame.dto.response.UsuarioResponseDTO;
 import br.com.fiap.sustentGame.service.UsuarioService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;

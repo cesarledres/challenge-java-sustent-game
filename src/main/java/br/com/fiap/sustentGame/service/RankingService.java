@@ -1,7 +1,7 @@
 
 package br.com.fiap.sustentGame.service;
 
-import br.com.fiap.sustentGame.dto.RankingResponseDTO;
+import br.com.fiap.sustentGame.dto.response.RankingResponseDTO;
 import br.com.fiap.sustentGame.model.Usuario;
 import br.com.fiap.sustentGame.repository.UsuarioRepository;
 import org.springframework.stereotype.Service;
