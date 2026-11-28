@@ -1,4 +1,4 @@
-package br.com.fiap.sustentGame.dto;
+package br.com.fiap.sustentGame.dto.request;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
