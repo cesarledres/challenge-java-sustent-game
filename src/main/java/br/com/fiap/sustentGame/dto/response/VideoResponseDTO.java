@@ -1,4 +1,4 @@
-package br.com.fiap.sustentGame.dto;
+package br.com.fiap.sustentGame.dto.response;
 
 import java.time.LocalDateTime;
 
