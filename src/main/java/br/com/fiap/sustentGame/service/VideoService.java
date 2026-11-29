@@ -31,10 +31,7 @@ public class VideoService {
     public VideoResponseDTO criar(VideoRequestDTO dados) {
         Usuario usuario = buscarUsuarioPorId(dados.usuarioId());
 
-        Video video = new Video();
-
-        video.setUrlVideo(dados.urlVideo());
-        video.setUsuario(usuario);
+        Video video = new Video(dados.urlVideo(), usuario);
 
         Video salvo = videoRepository.save(video);
 
