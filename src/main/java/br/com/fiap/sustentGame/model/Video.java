@@ -2,10 +2,12 @@
 package br.com.fiap.sustentGame.model;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
+import lombok.Getter;
+import lombok.Setter;
+
 import java.time.LocalDateTime;
 
+@Getter
 @Entity
 @Table(name = "T_VIDEO")
 public class Video {
@@ -13,15 +15,20 @@ public class Video {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank
+    @Setter
     private String urlVideo;
+
+    @Setter
     private String status = "PENDENTE";
-    private LocalDateTime dataEnvio = LocalDateTime.now();
+
+    private final LocalDateTime dataEnvio = LocalDateTime.now();
+
+    @Setter
     private Integer pontosRecebidos = 0;
 
-    @ManyToOne
+    @Setter
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "ID_USUARIO", nullable = false)
-    @NotNull
     private Usuario usuario;
 
     public Video(String urlVideo, Usuario usuario) {
@@ -32,51 +39,4 @@ public class Video {
     public Video() {
     }
 
-    public Long getId() {
-        return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
-    }
-
-    public String getUrlVideo() {
-        return urlVideo;
-    }
-
-    public void setUrlVideo(String urlVideo) {
-        this.urlVideo = urlVideo;
-    }
-
-    public String getStatus() {
-        return status;
-    }
-
-    public void setStatus(String status) {
-        this.status = status;
-    }
-
-    public LocalDateTime getDataEnvio() {
-        return dataEnvio;
-    }
-
-    public void setDataEnvio(LocalDateTime dataEnvio) {
-        this.dataEnvio = dataEnvio;
-    }
-
-    public Integer getPontosRecebidos() {
-        return pontosRecebidos;
-    }
-
-    public void setPontosRecebidos(Integer pontosRecebidos) {
-        this.pontosRecebidos = pontosRecebidos;
-    }
-
-    public Usuario getUsuario() {
-        return usuario;
-    }
-
-    public void setUsuario(Usuario usuario) {
-        this.usuario = usuario;
-    }
 }
