@@ -1,4 +1,3 @@
-
 # 🌱 SustentGame
 
 ## 📌 Sobre o Projeto
@@ -10,6 +9,8 @@ O objetivo da aplicação é incentivar a realização de ações sustentáveis 
 O sistema foi desenvolvido como uma **API RESTful utilizando Java e Spring Boot**, permitindo o gerenciamento de usuários, cadastro e validação de vídeos, atribuição de pontos e consulta ao ranking.
 
 A aplicação utiliza **Spring Data JPA e Hibernate** para persistência dos dados no **Oracle Database**, seguindo uma arquitetura em camadas para organizar as responsabilidades do sistema.
+
+Além disso, o projeto conta com **testes unitários automatizados utilizando JUnit e Mockito**, garantindo a verificação do comportamento das principais funcionalidades e regras de negócio da aplicação.
 
 ---
 
@@ -49,6 +50,8 @@ A aplicação utiliza **Spring Data JPA e Hibernate** para persistência dos dad
 - Hibernate
 - Oracle Database
 - Maven
+- JUnit 5
+- Mockito
 - IntelliJ IDEA
 - Git e GitHub
 
@@ -73,6 +76,30 @@ Cliente HTTP
      v
 Oracle Database
 ```
+
+---
+
+## 🧪 Testes Automatizados
+
+O projeto possui **testes unitários automatizados desenvolvidos com JUnit 5 e Mockito**, com o objetivo de verificar o comportamento das funcionalidades e garantir maior confiabilidade ao código.
+
+Os testes contemplam as camadas de serviço e controller, permitindo validar tanto as regras de negócio quanto o comportamento dos endpoints da API.
+
+### Tecnologias utilizadas
+
+- **JUnit 5:** framework utilizado para estruturar e executar os testes unitários.
+- **Mockito:** biblioteca utilizada para criar objetos simulados (*mocks*), isolando as dependências durante a execução dos testes.
+
+### Conceitos aplicados
+
+- Estruturação de testes utilizando o padrão **Arrange, Act e Assert (AAA)**.
+- Isolamento de dependências com Mockito.
+- Simulação de comportamentos utilizando `when()` e `thenReturn()`.
+- Verificação de interações com dependências utilizando `verify()`.
+- Validação de resultados com assertions, como `assertEquals()` e `assertThrows()`.
+- Utilização de `@Mock` e `@InjectMocks` para configuração dos testes.
+
+Os testes permitem verificar se os métodos executam os comportamentos esperados, contribuindo para a identificação de possíveis falhas e facilitando a manutenção e evolução da aplicação.
 
 ---
 
@@ -219,6 +246,22 @@ Após a inicialização, a API estará disponível localmente no endereço:
 
 Para acessar a versão publicada da API, utilize a URL disponibilizada pelo Render.
 
+### 4. Executar os Testes
+
+Para executar os testes unitários automatizados utilizando o Maven Wrapper no Windows:
+
+```bash
+mvnw.cmd test
+```
+
+Ou, caso o Maven esteja instalado:
+
+```bash
+mvn test
+```
+
+O Maven executará os testes configurados no projeto e apresentará os resultados no terminal.
+
 ---
 
 ## 🌐 Deploy
@@ -256,13 +299,13 @@ Para utilizar a API, basta informar a URL pública como endereço base das requi
 ### 🎥 Vídeos
 
 | Método | Endpoint | Descrição |
-|--------|---|---|
-| GET    | `/video` | Lista todos os vídeos cadastrados |
-| GET    | `/video/{id}` | Busca um vídeo pelo ID |
-| POST   | `/video` | Cadastra um vídeo vinculado a um usuário |
-| PUT    | `/video/{id}` | Atualiza os dados de um vídeo |
+|---|---|---|
+| GET | `/video` | Lista todos os vídeos cadastrados |
+| GET | `/video/{id}` | Busca um vídeo pelo ID |
+| POST | `/video` | Cadastra um vídeo vinculado a um usuário |
+| PUT | `/video/{id}` | Atualiza os dados de um vídeo |
 | DELETE | `/video/{id}` | Exclui um vídeo cadastrado |
-| PATCH  | `/video/{id}/validar` | Realiza a validação simulada de um vídeo |
+| PATCH | `/video/{id}/validar` | Realiza a validação simulada de um vídeo |
 
 A validação utiliza uma lógica de decisão aleatória para simular a aprovação ou rejeição de vídeos relacionados a ações sustentáveis.
 
@@ -292,7 +335,6 @@ Content-Type: application/json
 
 > **Observação:** os endpoints e exemplos apresentados devem corresponder às rotas e aos DTOs implementados na aplicação.
 
-
 ---
 
 ## 🧠 Conceitos Aplicados
@@ -311,12 +353,15 @@ Durante o desenvolvimento do projeto, foram aplicados conceitos como:
 - Persistência de dados
 - Validação de regras de negócio
 - Tratamento de exceções
+- Testes unitários automatizados
+- Testes isolados com mocks
+- Assertions e verificação de interações
 - Versionamento com Git
 
 ---
 
 ## 🎯 Objetivo Acadêmico
 
-O SustentGame tem como objetivo aplicar conhecimentos adquiridos durante o curso de **Análise e Desenvolvimento de Sistemas da FIAP**, integrando programação Java, desenvolvimento de APIs RESTful, persistência de dados e organização de software.
+O SustentGame tem como objetivo aplicar conhecimentos adquiridos durante o curso de **Análise e Desenvolvimento de Sistemas da FIAP**, integrando programação Java, desenvolvimento de APIs RESTful, persistência de dados, testes automatizados e organização de software.
 
-Além de atender à proposta do Challenge em parceria com a SoulUp, o projeto busca demonstrar a aplicação prática de conceitos de desenvolvimento backend e arquitetura de sistemas.
+Além de atender à proposta do Challenge em parceria com a SoulUp, o projeto busca demonstrar a aplicação prática de conceitos de desenvolvimento backend, arquitetura de sistemas e qualidade de código.
